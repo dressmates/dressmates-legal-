@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Destek & İletişim · dressmates</title>
+  <meta name="description" content="dressmates resmi destek sayfası, sıkça sorulan sorular ve support.dressmates@gmail.com iletişim bilgileri." />
+  <meta name="theme-color" content="#FAF5E9" />
+  <meta property="og:title" content="Destek & İletişim · dressmates" />
+  <meta property="og:description" content="dressmates resmi destek sayfası, sıkça sorulan sorular ve support.dressmates@gmail.com iletişim bilgileri." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="./icon.png" />
+  <link rel="apple-touch-icon" href="./icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --canvas: #FAF5E9;
+      --surface: #FFFDF8;
+      --surface-warm: #F2EAD8;
+      --surface-blush: #F3E6EC;
+      --hairline: #E4D9C9;
+      --ink: #45172F;
+      --ink-muted: #6E4C5D;
+      --brand-plum: #45172F;
+      --brand-mauve: #64213F;
+      --brand-olive: #737B49;
+      --cta-bg: linear-gradient(135deg, #45172F 0%, #64213F 100%);
+      --topbar-bg: rgba(250, 245, 233, 0.94);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --canvas: #351023;
+        --surface: #45172F;
+        --surface-warm: #531E39;
+        --surface-blush: #64213F;
+        --hairline: #66314C;
+        --ink: #FAF5E9;
+        --ink-muted: #DECBD3;
+        --brand-plum: #FAF5E9;
+        --brand-mauve: #EBD0DB;
+        --brand-olive: #919B60;
+        --cta-bg: linear-gradient(135deg, #687041 0%, #737B49 100%);
+        --topbar-bg: rgba(53, 16, 35, 0.94);
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.6;
+    }
+    a { color: var(--brand-mauve); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--topbar-bg);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--hairline);
+    }
+    .topbar-inner {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: inline-flex;
+      flex-direction: column;
+      gap: 1px;
+      text-decoration: none !important;
+    }
+    .brand-name {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      color: var(--brand-plum);
+      line-height: 1.1;
+    }
+    .brand-slogan {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .nav-link {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      padding: 7px 12px;
+      border-radius: 12px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .nav-link:hover {
+      background: var(--surface-warm);
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .nav-link.active {
+      background: var(--cta-bg);
+      color: #FAF5E9;
+    }
+    .app-btn {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--brand-plum);
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      padding: 7px 12px;
+      border-radius: 12px;
+    }
+    .app-btn:hover {
+      border-color: var(--brand-mauve);
+      text-decoration: none;
+    }
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: 24px;
+      padding: 26px 24px;
+      margin-bottom: 20px;
+    }
+    .hero-eyebrow {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--brand-mauve);
+      margin: 0 0 8px;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(24px, 4vw, 34px);
+      font-weight: 700;
+      line-height: 1.18;
+      margin: 0 0 10px;
+      color: var(--ink);
+    }
+    .hero p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-muted);
+      max-width: 66ch;
+    }
+    .meta-row {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--surface-warm);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: 22px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    .card h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 20px;
+      font-weight: 700;
+      margin: 0 0 12px;
+      color: var(--ink);
+    }
+    .card h3 {
+      font-size: 14px;
+      font-weight: 800;
+      margin: 18px 0 6px;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      background: var(--surface-blush);
+      color: var(--brand-mauve);
+      font-size: 12px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .card p {
+      margin: 0 0 10px;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+    .card p:last-child { margin-bottom: 0; }
+    .card ul, .card ol {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: var(--ink-muted);
+      font-size: 14px;
+    }
+    .card li { margin-bottom: 7px; }
+    .card li strong { color: var(--ink); }
+    .callout {
+      background: var(--canvas);
+      border: 1px solid var(--hairline);
+      border-radius: 16px;
+      padding: 14px 16px;
+      font-size: 13px;
+      color: var(--ink);
+      margin-top: 12px;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 18px;
+      border: none;
+      border-radius: 999px;
+      background: var(--cta-bg);
+      color: #FAF5E9 !important;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none !important;
+    }
+    .btn-primary:hover { opacity: 0.94; }
+    .btn-primary:disabled { opacity: 0.55; cursor: not-allowed; }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 16px;
+      border: 1px solid var(--hairline);
+      border-radius: 14px;
+      background: var(--surface);
+      color: var(--ink) !important;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none !important;
+    }
+    .btn-secondary:hover { border-color: var(--brand-mauve); }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .field {
+      margin-bottom: 14px;
+    }
+    .field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 13px;
+      border: 1px solid var(--hairline);
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      border-color: var(--brand-mauve);
+      background: var(--surface);
+    }
+    .status-box {
+      display: none;
+      margin-top: 14px;
+      padding: 13px 15px;
+      border-radius: 14px;
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+    .status-box.visible { display: block; }
+    .status-box.success {
+      background: #EDF4EA;
+      border: 1px solid #C5DAC0;
+      color: #2D4A26;
+    }
+    .status-box.error {
+      background: #FCEEEF;
+      border: 1px solid #E9BDC3;
+      color: #7A1F31;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .faq-item {
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: var(--canvas);
+      border: 1px solid var(--hairline);
+    }
+    .faq-item h4 {
+      margin: 0 0 6px;
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .faq-item p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+    .footer {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 20px 20px 44px;
+      border-top: 1px solid var(--hairline);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    @media (max-width: 600px) {
+      .hero, .card { padding: 18px 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="./index.html" class="brand">
+        <span class="brand-name">dressmates</span>
+        <span class="brand-slogan">Senin stilin, senin topluluğun.</span>
+      </a>
+      <nav class="nav" aria-label="Yasal ve destek sayfaları">
+        <a href="./privacy.html" class="nav-link">Gizlilik Politikası</a><a href="./account-deletion.html" class="nav-link">Hesap Silme</a><a href="./terms.html" class="nav-link">Kullanım Koşulları</a><a href="./support.html" class="nav-link active">Destek</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    <section class="hero">
+      <p class="hero-eyebrow">Yardım &amp; İletişim · App Support</p>
+      <h1>dressmates Destek Merkezi</h1>
+      <p>
+        Uygulama içi bir sorun yaşadıysan, hesabınla ilgili yardıma ihtiyacın varsa veya bir içerik bildirimi
+        hakkında bize ulaşmak istiyorsan doğrudan aşağıdaki destek formunu ya da e-posta adresimizi kullanabilirsin.
+      </p>
+      <div class="actions">
+        <a href="mailto:support.dressmates@gmail.com?subject=%5Bdressmates%20Destek%5D%20Yard%C4%B1m%20Talebi" class="btn-primary">
+          E-posta Gönder (support.dressmates@gmail.com)
+        </a>
+        <a href="./account-deletion.html" class="btn-secondary">Hesap Silme Rehberi</a>
+      </div>
+    </section>
+
+    <article class="card">
+      <h2>Sorun Bildir / Destek Formu</h2>
+      <p>
+        Mesajın destek ekibimize iletilir. Geri dönüş yapabilmemiz için iletişim e-posta adresini ekleyebilirsin.
+      </p>
+      <form id="support-form" novalidate>
+        <div class="field">
+          <label for="support-category">Konu</label>
+          <select id="support-category" name="category">
+            <option value="bug">Teknik Hata veya Çökme</option>
+            <option value="account">Giriş veya Hesap Sorunu (Apple / Google / E-posta)</option>
+            <option value="media">Fotoğraf veya Video Yükleme</option>
+            <option value="ui">Görünüm veya Tasarım Aksaklığı</option>
+            <option value="other">Diğer Sorun veya Öneri</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="support-email">İletişim E-postası (isteğe bağlı)</label>
+          <input
+            id="support-email"
+            name="contactEmail"
+            type="email"
+            maxlength="120"
+            placeholder="ornek@gmail.com"
+            autocomplete="email"
+          />
+        </div>
+
+        <div class="field">
+          <label for="support-handle">Kullanıcı Adın (isteğe bağlı)</label>
+          <input
+            id="support-handle"
+            name="reporterHandle"
+            type="text"
+            maxlength="32"
+            placeholder="kullanici_adin"
+          />
+        </div>
+
+        <div class="field">
+          <label for="support-message">Yaşadığın Sorunu veya Talebini Kısaca Yaz *</label>
+          <textarea
+            id="support-message"
+            name="message"
+            rows="4"
+            maxlength="1000"
+            required
+            placeholder="Hangi ekranda ne olduğunu kısaca anlatabilir misin?"
+          ></textarea>
+        </div>
+
+        <button id="support-submit" type="submit" class="btn-primary">
+          Destek Talebi Gönder
+        </button>
+
+        <div id="support-status" class="status-box" role="status" aria-live="polite"></div>
+        <div id="support-fallback" class="actions" style="display:none;">
+          <a id="support-mailto-link" class="btn-secondary" href="mailto:support.dressmates@gmail.com">
+            E-posta Uygulamasıyla Gönder
+          </a>
+        </div>
+      </form>
+    </article>
+
+    <article class="card">
+      <h2>Sıkça Sorulan Sorular (FAQ)</h2>
+      <div class="grid-2">
+        <div class="faq-item">
+          <h4>Apple veya Google hesabımla nasıl giriş yaparım?</h4>
+          <p>
+            Uygulamadaki <strong>Giriş Yap</strong> ekranından “Apple ile Devam Et”, “Google ile Devam Et” veya e-posta/şifre
+            seçeneklerinden biriyle saniyeler içinde hesabına erişebilirsin.
+          </p>
+        </div>
+        <div class="faq-item">
+          <h4>Kombinlerimi gizli tutabilir miyim?</h4>
+          <p>
+            Evet. Yeni bir Fitcheck yüklerken veya mevcut gönderinin menüsünden <strong>My Archive</strong> seçeneğini
+            kullanarak kombini yalnızca kendi görebileceğin özel arşive alabilirsin.
+          </p>
+        </div>
+        <div class="faq-item">
+          <h4>Rahatsız edici bir içeriği veya kullanıcıyı nasıl bildiririm?</h4>
+          <p>
+            Her kombin ve yorum kartında yer alan <strong>Şikayet Et</strong> veya <strong>Engelle</strong> seçeneğiyle
+            içeriği anında akışından gizleyebilir ve moderasyon ekibimize bildirebilirsin.
+          </p>
+        </div>
+        <div class="faq-item">
+          <h4>Hesabımı ve tüm verilerimi nasıl silerim?</h4>
+          <p>
+            Uygulama içinde <strong>profile → Ayarlar → Hesabımı Kalıcı Olarak Sil</strong> adımını
+            izleyebilir veya <a href="./account-deletion.html">Hesap Silme Rehberi</a> sayfasındaki adımları uygulayabilirsin.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" lang="en">
+      <h2>English Support Contact (App Store &amp; Google Play)</h2>
+      <p>
+        Need help with your dressmates account, Sign in with Apple, content moderation, or privacy requests?
+        Email our support team at <a href="mailto:support.dressmates@gmail.com">support.dressmates@gmail.com</a>. We typically respond
+        within 24–48 business hours.
+      </p>
+      <ul>
+        <li><strong>Privacy Policy:</strong> <a href="./privacy.html">privacy.html</a></li>
+        <li><strong>Terms &amp; Community Guidelines:</strong> <a href="./terms.html">terms.html</a></li>
+        <li><strong>Account &amp; Data Deletion:</strong> <a href="./account-deletion.html">account-deletion.html</a></li>
+      </ul>
+    </article>
+  
+  </main>
+
+  <footer class="footer">
+    <div>© 2026 dressmates · İletişim: <a href="mailto:support.dressmates@gmail.com">support.dressmates@gmail.com</a></div>
+    <div class="footer-links">
+      <a href="./privacy.html">Gizlilik Politikası</a>
+      <a href="./account-deletion.html">Hesap Silme</a>
+      <a href="./terms.html">Kullanım Koşulları</a>
+      <a href="./support.html">Destek</a>
+    </div>
+  </footer>
+  <script>
+  (function () {
+    var form = document.getElementById("support-form");
+    var statusBox = document.getElementById("support-status");
+    if (!form || !statusBox) return;
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      var category = document.getElementById("support-category").value || "other";
+      var contactEmail = (document.getElementById("support-email").value || "").trim();
+      var reporterHandle = (document.getElementById("support-handle").value || "").trim().replace(/^@+/, "");
+      var message = (document.getElementById("support-message").value || "").trim();
+      if (message.length < 5) {
+        statusBox.className = "status-box visible error";
+        statusBox.textContent = "Lütfen yaşadığın sorunu en az 5 karakterle kısaca açıkla.";
+        return;
+      }
+      var subject = encodeURIComponent("[dressmates Destek] " + category);
+      var body = encodeURIComponent(
+        "Kullanıcı: " + (reporterHandle ? "@" + reporterHandle : "Belirtilmedi") + "\n" +
+        "İletişim: " + (contactEmail || "Belirtilmedi") + "\n\n" + message
+      );
+      statusBox.className = "status-box visible success";
+      statusBox.textContent = "E-posta uygulaman açılıyor. Açılmazsa doğrudan support.dressmates@gmail.com adresine yazabilirsin.";
+      window.location.href = "mailto:support.dressmates@gmail.com?subject=" + subject + "&body=" + body;
+    });
+  })();
+</script>
+</body>
+</html>

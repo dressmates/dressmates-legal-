@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kullanım Koşulları · dressmates</title>
+  <meta name="description" content="dressmates Kullanım Koşulları (Terms & Conditions), Topluluk Kuralları ve moderasyon ilkeleri." />
+  <meta name="theme-color" content="#FAF5E9" />
+  <meta property="og:title" content="Kullanım Koşulları · dressmates" />
+  <meta property="og:description" content="dressmates Kullanım Koşulları (Terms & Conditions), Topluluk Kuralları ve moderasyon ilkeleri." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="./icon.png" />
+  <link rel="apple-touch-icon" href="./icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --canvas: #FAF5E9;
+      --surface: #FFFDF8;
+      --surface-warm: #F2EAD8;
+      --surface-blush: #F3E6EC;
+      --hairline: #E4D9C9;
+      --ink: #45172F;
+      --ink-muted: #6E4C5D;
+      --brand-plum: #45172F;
+      --brand-mauve: #64213F;
+      --brand-olive: #737B49;
+      --cta-bg: linear-gradient(135deg, #45172F 0%, #64213F 100%);
+      --topbar-bg: rgba(250, 245, 233, 0.94);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --canvas: #351023;
+        --surface: #45172F;
+        --surface-warm: #531E39;
+        --surface-blush: #64213F;
+        --hairline: #66314C;
+        --ink: #FAF5E9;
+        --ink-muted: #DECBD3;
+        --brand-plum: #FAF5E9;
+        --brand-mauve: #EBD0DB;
+        --brand-olive: #919B60;
+        --cta-bg: linear-gradient(135deg, #687041 0%, #737B49 100%);
+        --topbar-bg: rgba(53, 16, 35, 0.94);
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.6;
+    }
+    a { color: var(--brand-mauve); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--topbar-bg);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--hairline);
+    }
+    .topbar-inner {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: inline-flex;
+      flex-direction: column;
+      gap: 1px;
+      text-decoration: none !important;
+    }
+    .brand-name {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      color: var(--brand-plum);
+      line-height: 1.1;
+    }
+    .brand-slogan {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .nav-link {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      padding: 7px 12px;
+      border-radius: 12px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .nav-link:hover {
+      background: var(--surface-warm);
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .nav-link.active {
+      background: var(--cta-bg);
+      color: #FAF5E9;
+    }
+    .app-btn {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--brand-plum);
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      padding: 7px 12px;
+      border-radius: 12px;
+    }
+    .app-btn:hover {
+      border-color: var(--brand-mauve);
+      text-decoration: none;
+    }
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: 24px;
+      padding: 26px 24px;
+      margin-bottom: 20px;
+    }
+    .hero-eyebrow {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--brand-mauve);
+      margin: 0 0 8px;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(24px, 4vw, 34px);
+      font-weight: 700;
+      line-height: 1.18;
+      margin: 0 0 10px;
+      color: var(--ink);
+    }
+    .hero p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-muted);
+      max-width: 66ch;
+    }
+    .meta-row {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--surface-warm);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: 22px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    .card h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 20px;
+      font-weight: 700;
+      margin: 0 0 12px;
+      color: var(--ink);
+    }
+    .card h3 {
+      font-size: 14px;
+      font-weight: 800;
+      margin: 18px 0 6px;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      background: var(--surface-blush);
+      color: var(--brand-mauve);
+      font-size: 12px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .card p {
+      margin: 0 0 10px;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+    .card p:last-child { margin-bottom: 0; }
+    .card ul, .card ol {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: var(--ink-muted);
+      font-size: 14px;
+    }
+    .card li { margin-bottom: 7px; }
+    .card li strong { color: var(--ink); }
+    .callout {
+      background: var(--canvas);
+      border: 1px solid var(--hairline);
+      border-radius: 16px;
+      padding: 14px 16px;
+      font-size: 13px;
+      color: var(--ink);
+      margin-top: 12px;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 18px;
+      border: none;
+      border-radius: 999px;
+      background: var(--cta-bg);
+      color: #FAF5E9 !important;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none !important;
+    }
+    .btn-primary:hover { opacity: 0.94; }
+    .btn-primary:disabled { opacity: 0.55; cursor: not-allowed; }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 16px;
+      border: 1px solid var(--hairline);
+      border-radius: 14px;
+      background: var(--surface);
+      color: var(--ink) !important;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none !important;
+    }
+    .btn-secondary:hover { border-color: var(--brand-mauve); }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .field {
+      margin-bottom: 14px;
+    }
+    .field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 13px;
+      border: 1px solid var(--hairline);
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      border-color: var(--brand-mauve);
+      background: var(--surface);
+    }
+    .status-box {
+      display: none;
+      margin-top: 14px;
+      padding: 13px 15px;
+      border-radius: 14px;
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+    .status-box.visible { display: block; }
+    .status-box.success {
+      background: #EDF4EA;
+      border: 1px solid #C5DAC0;
+      color: #2D4A26;
+    }
+    .status-box.error {
+      background: #FCEEEF;
+      border: 1px solid #E9BDC3;
+      color: #7A1F31;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .faq-item {
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: var(--canvas);
+      border: 1px solid var(--hairline);
+    }
+    .faq-item h4 {
+      margin: 0 0 6px;
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .faq-item p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+    .footer {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 20px 20px 44px;
+      border-top: 1px solid var(--hairline);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    @media (max-width: 600px) {
+      .hero, .card { padding: 18px 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="./index.html" class="brand">
+        <span class="brand-name">dressmates</span>
+        <span class="brand-slogan">Senin stilin, senin topluluğun.</span>
+      </a>
+      <nav class="nav" aria-label="Yasal ve destek sayfaları">
+        <a href="./privacy.html" class="nav-link">Gizlilik Politikası</a><a href="./account-deletion.html" class="nav-link">Hesap Silme</a><a href="./terms.html" class="nav-link active">Kullanım Koşulları</a><a href="./support.html" class="nav-link">Destek</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    <section class="hero">
+      <p class="hero-eyebrow">Kullanım Koşulları &amp; Topluluk Kuralları · Terms of Service</p>
+      <h1>dressmates Kullanım Koşulları (Terms &amp; Conditions)</h1>
+      <p>
+        dressmates topluluğunu güvenli, ilham verici ve saygılı tutmak için tüm üyelerimiz aşağıdaki kullanım
+        koşullarını ve topluluk kurallarını kabul eder.
+      </p>
+      <div class="meta-row">
+        <span>Son Güncelleme: 24 Kasım 2026</span>
+        <span>Sürüm: 2026-04-20</span>
+        <span>İletişim: <a href="mailto:support.dressmates@gmail.com">support.dressmates@gmail.com</a></span>
+      </div>
+    </section>
+
+    <article class="card">
+      <h2>Kullanım Koşulları</h2>
+
+      <h3><span class="num">1</span> Hizmetin Kapsamı</h3>
+      <p>
+        dressmates; kullanıcıların günlük ve özel gün kombinlerini (Fitcheck) paylaşabildiği, topluluktan stil
+        önerisi ve ilham alabildiği, beğendikleri ve kaydettikleri görünümleri profilinde sergileyebildiği,
+        takipçileri ve takip ettikleriyle etkileşime geçip özel mesajlaşabildiği sosyal bir stil platformudur.
+      </p>
+
+      <h3><span class="num">2</span> Üyelik ve Hesap Güvenliği</h3>
+      <p>
+        dressmates’e Apple hesabınla, Google hesabınla ya da uygulama içinden doğrudan e-posta ile hesap oluşturarak
+        üye olabilirsin. Hesap güvenliğinden, şifreni gizli tutmaktan ve verdiğin bilgilerin doğruluğundan sen sorumlusun.
+        Platform 15 yaş ve üzeri kullanıcılar içindir.
+      </p>
+
+      <h3><span class="num">3</span> Topluluk Kuralları ve Zararlı İçeriğe Sıfır Tolerans</h3>
+      <p>
+        Kombin paylaşımlarında, stil önerilerinde ve özel mesajlarda yapıcı ve saygılı bir dil esastır. Hakaret, taciz,
+        nefret söylemi, spam, müstehcenlik, çıplaklık veya başkalarının haklarını ihlal eden içeriklere kesinlikle izin
+        verilmez. Rahatsız edici gördüğün herhangi bir kombini, yorumu veya hesabı uygulama içindeki
+        <strong>Şikayet Et</strong> butonundan moderasyon ekibimize bildirebilir, anında akışından gizleyebilir ve
+        istemediğin hesapları dilediğin an engelleyebilirsin.
+      </p>
+
+      <h3><span class="num">4</span> Gizlilik ve Kişisel Verilerin Korunması</h3>
+      <p>
+        E-posta adresin, doğum tarihin, telefon numaran ve şehir bilgin yalnızca senin erişebileceğin ayrı bir korumalı
+        kasada saklanır; diğer üyelerle kesinlikle paylaşılmaz ve profilinde görünmez. Gizli tutmak istediğin
+        kombinlerini <strong>My Archive</strong> bölümünde yalnızca kendine özel saklayabilirsin.
+      </p>
+
+      <h3><span class="num">5</span> İçerik Sorumluluğu ve Kontrol</h3>
+      <p>
+        Paylaştığın fotoğraf, video ve metinlerin kullanım hakkına sahip olduğunu beyan edersin. Paylaştığın bir kombini
+        dilediğin zaman düzenleyebilir, gizli arşive (My Archive) alabilir veya kalıcı olarak silebilirsin.
+      </p>
+
+      <h3><span class="num">6</span> Hesap Silme ve Verilerin Kalıcı Temizlenmesi</h3>
+      <p>
+        Hesabını dilediğin zaman uygulama içinden <strong>profile → Ayarlar → Hesabımı Kalıcı Olarak Sil</strong>
+        adımıyla kalıcı olarak silebilirsin. Detaylar için <a href="./account-deletion.html">Hesap Silme Rehberi</a> sayfasını
+        inceleyebilirsin.
+      </p>
+
+      <h3><span class="num">7</span> Koşulların Güncellenmesi</h3>
+      <p>
+        dressmates, güvenlik ve ürün geliştirmeleri doğrultusunda bu Kullanım Koşullarını güncelleyebilir. Üyeliğini
+        oluşturarak veya kullanmaya devam ederek güncel koşulları kabul etmiş sayılırsın.
+      </p>
+    </article>
+
+    <article class="card" lang="en">
+      <h2>Community Guidelines &amp; Zero-Tolerance Policy (English Summary)</h2>
+      <p>
+        dressmates enforces zero tolerance for objectionable content or abusive behavior, including harassment, hate
+        speech, sexually explicit content, impersonation, or spam. Users can immediately report any outfit, comment,
+        or account and block abusive users in-app. Reported content is reviewed by our moderation team within 24 hours,
+        and violating content or accounts are removed.
+      </p>
+    </article>
+  
+  </main>
+
+  <footer class="footer">
+    <div>© 2026 dressmates · İletişim: <a href="mailto:support.dressmates@gmail.com">support.dressmates@gmail.com</a></div>
+    <div class="footer-links">
+      <a href="./privacy.html">Gizlilik Politikası</a>
+      <a href="./account-deletion.html">Hesap Silme</a>
+      <a href="./terms.html">Kullanım Koşulları</a>
+      <a href="./support.html">Destek</a>
+    </div>
+  </footer>
+  
+</body>
+</html>

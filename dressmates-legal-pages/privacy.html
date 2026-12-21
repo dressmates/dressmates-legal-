@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gizlilik Politikası & KVKK · dressmates</title>
+  <meta name="description" content="dressmates Gizlilik Politikası, 6698 sayılı KVKK Aydınlatma Metni ve App Store / Google Play veri güvenliği açıklamaları." />
+  <meta name="theme-color" content="#FAF5E9" />
+  <meta property="og:title" content="Gizlilik Politikası & KVKK · dressmates" />
+  <meta property="og:description" content="dressmates Gizlilik Politikası, 6698 sayılı KVKK Aydınlatma Metni ve App Store / Google Play veri güvenliği açıklamaları." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="./icon.png" />
+  <link rel="apple-touch-icon" href="./icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --canvas: #FAF5E9;
+      --surface: #FFFDF8;
+      --surface-warm: #F2EAD8;
+      --surface-blush: #F3E6EC;
+      --hairline: #E4D9C9;
+      --ink: #45172F;
+      --ink-muted: #6E4C5D;
+      --brand-plum: #45172F;
+      --brand-mauve: #64213F;
+      --brand-olive: #737B49;
+      --cta-bg: linear-gradient(135deg, #45172F 0%, #64213F 100%);
+      --topbar-bg: rgba(250, 245, 233, 0.94);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --canvas: #351023;
+        --surface: #45172F;
+        --surface-warm: #531E39;
+        --surface-blush: #64213F;
+        --hairline: #66314C;
+        --ink: #FAF5E9;
+        --ink-muted: #DECBD3;
+        --brand-plum: #FAF5E9;
+        --brand-mauve: #EBD0DB;
+        --brand-olive: #919B60;
+        --cta-bg: linear-gradient(135deg, #687041 0%, #737B49 100%);
+        --topbar-bg: rgba(53, 16, 35, 0.94);
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.6;
+    }
+    a { color: var(--brand-mauve); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--topbar-bg);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--hairline);
+    }
+    .topbar-inner {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: inline-flex;
+      flex-direction: column;
+      gap: 1px;
+      text-decoration: none !important;
+    }
+    .brand-name {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      color: var(--brand-plum);
+      line-height: 1.1;
+    }
+    .brand-slogan {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .nav-link {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      padding: 7px 12px;
+      border-radius: 12px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .nav-link:hover {
+      background: var(--surface-warm);
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .nav-link.active {
+      background: var(--cta-bg);
+      color: #FAF5E9;
+    }
+    .app-btn {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--brand-plum);
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      padding: 7px 12px;
+      border-radius: 12px;
+    }
+    .app-btn:hover {
+      border-color: var(--brand-mauve);
+      text-decoration: none;
+    }
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: 24px;
+      padding: 26px 24px;
+      margin-bottom: 20px;
+    }
+    .hero-eyebrow {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--brand-mauve);
+      margin: 0 0 8px;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(24px, 4vw, 34px);
+      font-weight: 700;
+      line-height: 1.18;
+      margin: 0 0 10px;
+      color: var(--ink);
+    }
+    .hero p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-muted);
+      max-width: 66ch;
+    }
+    .meta-row {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--surface-warm);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: 22px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    .card h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 20px;
+      font-weight: 700;
+      margin: 0 0 12px;
+      color: var(--ink);
+    }
+    .card h3 {
+      font-size: 14px;
+      font-weight: 800;
+      margin: 18px 0 6px;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      background: var(--surface-blush);
+      color: var(--brand-mauve);
+      font-size: 12px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .card p {
+      margin: 0 0 10px;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+    .card p:last-child { margin-bottom: 0; }
+    .card ul, .card ol {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: var(--ink-muted);
+      font-size: 14px;
+    }
+    .card li { margin-bottom: 7px; }
+    .card li strong { color: var(--ink); }
+    .callout {
+      background: var(--canvas);
+      border: 1px solid var(--hairline);
+      border-radius: 16px;
+      padding: 14px 16px;
+      font-size: 13px;
+      color: var(--ink);
+      margin-top: 12px;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 18px;
+      border: none;
+      border-radius: 999px;
+      background: var(--cta-bg);
+      color: #FAF5E9 !important;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none !important;
+    }
+    .btn-primary:hover { opacity: 0.94; }
+    .btn-primary:disabled { opacity: 0.55; cursor: not-allowed; }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 16px;
+      border: 1px solid var(--hairline);
+      border-radius: 14px;
+      background: var(--surface);
+      color: var(--ink) !important;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none !important;
+    }
+    .btn-secondary:hover { border-color: var(--brand-mauve); }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .field {
+      margin-bottom: 14px;
+    }
+    .field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 13px;
+      border: 1px solid var(--hairline);
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      border-color: var(--brand-mauve);
+      background: var(--surface);
+    }
+    .status-box {
+      display: none;
+      margin-top: 14px;
+      padding: 13px 15px;
+      border-radius: 14px;
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+    .status-box.visible { display: block; }
+    .status-box.success {
+      background: #EDF4EA;
+      border: 1px solid #C5DAC0;
+      color: #2D4A26;
+    }
+    .status-box.error {
+      background: #FCEEEF;
+      border: 1px solid #E9BDC3;
+      color: #7A1F31;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .faq-item {
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: var(--canvas);
+      border: 1px solid var(--hairline);
+    }
+    .faq-item h4 {
+      margin: 0 0 6px;
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .faq-item p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+    .footer {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 20px 20px 44px;
+      border-top: 1px solid var(--hairline);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    @media (max-width: 600px) {
+      .hero, .card { padding: 18px 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="./index.html" class="brand">
+        <span class="brand-name">dressmates</span>
+        <span class="brand-slogan">Senin stilin, senin topluluğun.</span>
+      </a>
+      <nav class="nav" aria-label="Yasal ve destek sayfaları">
+        <a href="./privacy.html" class="nav-link active">Gizlilik Politikası</a><a href="./account-deletion.html" class="nav-link">Hesap Silme</a><a href="./terms.html" class="nav-link">Kullanım Koşulları</a><a href="./support.html" class="nav-link">Destek</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    <section class="hero">
+      <p class="hero-eyebrow">Gizlilik &amp; KVKK · Privacy Policy</p>
+      <h1>dressmates Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
+      <p>
+        dressmates olarak kişisel verilerinizin güvenliğine ve gizliliğine en üst düzeyde önem veriyoruz.
+        Bu sayfa; 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında aydınlatma metnimizi,
+        uygulama gizlilik politikamızı ve App Store / Google Play incelemesi için İngilizce özeti içerir.
+      </p>
+      <div class="meta-row">
+        <span>Son Güncelleme: 24 Kasım 2026 (November 24, 2026)</span>
+        <span>Sürüm: 2026-11-24</span>
+        <span>İletişim: <a href="mailto:support.dressmates@gmail.com">support.dressmates@gmail.com</a></span>
+      </div>
+    </section>
+
+    <article class="card">
+      <h2>KVKK Aydınlatma Metni (6698 Sayılı Kanun)</h2>
+      <p>
+        dressmates olarak, kişisel verilerinizin güvenliğine ve gizliliğine en üst düzeyde önem veriyoruz.
+        6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) uyarınca, Veri Sorumlusu sıfatıyla kişisel
+        verilerinizi aşağıda açıklanan kapsamda işlemekteyiz.
+      </p>
+
+      <h3><span class="num">1</span> İşlenen Kişisel Verileriniz</h3>
+      <ul>
+        <li><strong>Kimlik ve Hesap Bilgileri:</strong> Ad, soyad (isteğe bağlı), kullanıcı adı, doğum tarihi, profil fotoğrafı, benzersiz kullanıcı kimliği (User ID / UID) ile Apple ile Giriş veya Google ile Giriş kapsamında paylaşılan doğrulama bilgileri.</li>
+        <li><strong>İletişim Bilgileri:</strong> E-posta adresi (Apple Özel E-posta Aktarımı dahil), telefon numarası ve şehir bilgisi (yalnızca kullanıcının erişebildiği korumalı kasada tutulur).</li>
+        <li><strong>Görsel ve İçerik Verileri:</strong> Platforma yüklediğiniz kombin (Fitcheck) fotoğraf ve videoları, açıklamalar, parça linkleri, yazdığınız yorumlar, beğeniler, kayıtlar, özel mesajlar ve engelleme/şikayet kayıtları.</li>
+        <li><strong>İşlem Güvenliği ve Teknik Veriler:</strong> IP adresi, cihaz modeli, işletim sistemi sürümü, oturum güvenliği için uygulama içi cihaz kimliği (güvenilen cihaz yönetimi), hata/sorun bildirimleri ve isteğe bağlı bildirim belirteçleri.</li>
+      </ul>
+
+      <h3><span class="num">2</span> Kişisel Verilerin İşlenme Amaçları</h3>
+      <ul>
+        <li>Üyelik kaydınızın oluşturulması, kimlik doğrulama (Apple, Google veya E-posta) ve hesap güvenliğinin sağlanması,</li>
+        <li>Kombin fotoğraf ve videolarının depolanması, topluluk akışında veya özel arşivde (My Archive) listelenmesi ve yorumlama/beğenme süreçlerinin yürütülmesi,</li>
+        <li>Uygulama içi bildirimlerin (yeni yorum, beğeni, takip ve güvenlik uyarıları) iletilmesi,</li>
+        <li>Topluluk kurallarına aykırı ve zararlı içeriklerin tespit edilerek moderasyonun sağlanması,</li>
+        <li>Uygulama hatalarının tespit edilip giderilmesi ve performans iyileştirmelerinin yapılması,</li>
+        <li>Yetkili kamu kurum ve kuruluşlarının yasal taleplerinin karşılanması.</li>
+      </ul>
+
+      <h3><span class="num">3</span> Kişisel Verilerin İşlenmesinin Hukuki Sebepleri</h3>
+      <ul>
+        <li>Üyelik sözleşmesinin kurulması ve ifasıyla doğrudan doğruya ilgili olması (KVKK Madde 5/2-c),</li>
+        <li>Veri sorumlusunun hukuki yükümlülüğünü yerine getirebilmesi için zorunlu olması (KVKK Madde 5/2-ç),</li>
+        <li>Temel hak ve özgürlüklerinize zarar vermemek kaydıyla platform güvenliğinin ve teknik kararlılığın sağlanması için meşru menfaatlerimizin bulunması (KVKK Madde 5/2-f),</li>
+        <li>Altyapı ve bulut barındırma hizmetlerinin yurt dışı kaynaklı sunucularda yürütülmesi ile tercihlerinize bağlı bildirim/analiz süreçleri için açık rızanızın bulunması (KVKK Madde 5/1 ve Madde 9).</li>
+      </ul>
+
+      <h3><span class="num">4</span> Kişisel Verilerin Aktarılması ve Yurt Dışı Altyapı Kullanımı</h3>
+      <p>dressmates, kullanıcı verilerini hiçbir koşulda üçüncü taraflara satmaz ve reklam amaçlı takip (ad tracking) yapmaz. Kişisel verileriniz:</p>
+      <ul>
+        <li><strong>Diğer Kullanıcılar:</strong> Yalnızca topluluğa açık paylaştığınız kombinler, kullanıcı adınız ve yorumlarınız diğer üyelerle paylaşılır. E-posta adresiniz, telefon numaranız, doğum tarihiniz ve şehir bilginiz hiçbir zaman diğer kullanıcılara gösterilmez.</li>
+        <li><strong>Teknoloji ve Bulut Altyapı Sağlayıcısı (Google Firebase):</strong> Veritabanı, dosya depolama, kimlik doğrulama ve bildirim altyapısı Google LLC (Google Firebase) hizmetleri üzerinden yürütülür. Verileriniz aktarım sırasında (TLS/HTTPS) ve depolama sırasında (AES-256) şifrelenerek sıkı Firebase Security Rules koruması altında barındırılır.</li>
+        <li><strong>Yetkili Kurumlar:</strong> Yasal bir zorunluluk doğması halinde yetkili kamu kurumları ve adli makamlarla paylaşılabilir.</li>
+      </ul>
+
+      <h3><span class="num">5</span> Verilerin Saklanması ve Silinmesi</h3>
+      <p>
+        Hesabınızı uygulama içinden <strong>profile → Ayarlar → Hesabımı Kalıcı Olarak Sil</strong> adımıyla
+        sildiğinizde Firebase Authentication hesabınız, Firestore profil/özel kasa verileriniz, Cloud Storage üzerindeki
+        tüm fotoğraf ve videolarınız, özel mesajlarınız ve takip kayıtlarınız kalıcı olarak silinir. Ayrıntılar için
+        <a href="./account-deletion.html">Hesap Silme Rehberi</a> sayfasını inceleyebilirsiniz.
+      </p>
+
+      <h3><span class="num">6</span> KVKK Madde 11 Kapsamındaki Haklarınız</h3>
+      <p>
+        Veri sahibi olarak <a href="mailto:support.dressmates@gmail.com">support.dressmates@gmail.com</a> adresinden bize başvurarak verilerinizin
+        işlenip işlenmediğini öğrenme, bilgi talep etme, işlenme amacını öğrenme, yurt içi/yurt dışı aktarılan üçüncü kişileri
+        bilme, eksik veya yanlış verilerin düzeltilmesini ve KVKK Madde 7 kapsamında silinmesini/yok edilmesini isteme haklarına sahipsiniz.
+      </p>
+    </article>
+
+    <article class="card">
+      <h2>Gizlilik Politikası ve Çocukların Gizliliği</h2>
+      <ul>
+        <li><strong>Kullanılan Firebase Modülleri:</strong> Firebase Authentication (Apple, Google ve E-posta girişi), Cloud Firestore (profiller, kombinler, yorumlar ve özel kasa), Firebase Cloud Storage (kombin medyaları) ve isteğe bağlı anlık bildirim servisleri.</li>
+        <li><strong>Gizlilik Kontrolleriniz:</strong> Kombinlerinizi yalnızca kendinizin görebileceği <strong>My Archive</strong> alanında saklayabilir, dilediğiniz zaman düzenleyebilir veya silebilir; rahatsız edici kullanıcıları engelleyip içerikleri şikayet edebilirsiniz.</li>
+        <li><strong>Cihaz İzinleri (Galeri, Kamera ve Mikrofon):</strong> dressmates yalnızca senin seçtiğin kombin ve profil görsellerine erişir; arka planda kamera, mikrofon, konum veya rehber erişimi yapmaz. iOS sürümünde sistem medya seçicisi doğrudan fotoğraf veya video çekme seçeneği sunabildiği için Apple’ın platform kuralları gereği kamera ve mikrofon izin açıklamaları tanımlıdır; bu izinler yalnızca sen anlık çekim seçtiğinde ve açık onayınla kullanılır.</li>
+        <li><strong>Yaş Sınırı (15+):</strong> dressmates, 15 yaşın (veya ilgili ülkedeki yasal dijital rıza yaşının) altındaki çocuklara yönelik değildir. Bu yaş sınırının altındaki kullanıcılara ait veri tespit edilirse ilgili hesap ve veriler derhal silinir.</li>
+      </ul>
+    </article>
+
+    <article class="card" lang="en">
+      <h2>Privacy Policy Summary (English · App Store &amp; Google Play)</h2>
+      <p>
+        <strong>dressmates</strong> (“we”, “our”) is a social style and outfit-sharing community. We respect your privacy
+        and never sell your personal data or track you across third-party apps or websites for advertising.
+      </p>
+      <ul>
+        <li><strong>Account &amp; Authentication Data:</strong> When you sign in using Sign in with Apple, Google Sign-In, or email/password, we process your authentication UID, display name, handle, and email address (including Apple Private Relay addresses). Private details such as email, phone number, birth date, and city are stored in an owner-only protected vault and are never visible to other users.</li>
+        <li><strong>User-Generated Content (UGC):</strong> Outfit photos/videos (“Fitchecks”), captions, piece links, comments, likes, bookmarks, and private messages you choose to create. You can keep outfits private in <em>My Archive</em> or delete them at any time.</li>
+        <li><strong>Device Permissions (Photo Library, Camera &amp; Microphone):</strong> dressmates only accesses photos or videos you explicitly select. Background camera, microphone, location, and contacts access are never used. On iOS, because the system media picker can offer a “Take Photo or Video” option, Camera and Microphone usage descriptions are included as required by Apple’s platform guidelines and are only used if you explicitly choose to capture media.</li>
+        <li><strong>Infrastructure &amp; Security:</strong> Authentication, database, and media storage are powered by Google Firebase with encryption in transit (TLS/HTTPS), encryption at rest, and strict server-enforced Firebase Security Rules.</li>
+        <li><strong>No Ad Tracking:</strong> dressmates does not use third-party advertising SDKs or cross-app tracking (ATT).</li>
+        <li><strong>Children’s Privacy:</strong> dressmates is intended for users aged 15 and older. Accounts identified as belonging to children under 15 are promptly deleted.</li>
+        <li><strong>Account &amp; Data Deletion:</strong> You can permanently delete your account and all associated data directly inside the app via <em>profile → Ayarlar → Hesabımı Kalıcı Olarak Sil</em>, or request deletion by emailing <a href="mailto:support.dressmates@gmail.com">support.dressmates@gmail.com</a>. See our <a href="./account-deletion.html">Account Deletion Guide</a>.</li>
+      </ul>
+      <div class="callout">
+        <strong>Privacy Contact:</strong> For data access, correction, or deletion inquiries, contact
+        <a href="mailto:support.dressmates@gmail.com">support.dressmates@gmail.com</a>.
+      </div>
+    </article>
+  
+  </main>
+
+  <footer class="footer">
+    <div>© 2026 dressmates · İletişim: <a href="mailto:support.dressmates@gmail.com">support.dressmates@gmail.com</a></div>
+    <div class="footer-links">
+      <a href="./privacy.html">Gizlilik Politikası</a>
+      <a href="./account-deletion.html">Hesap Silme</a>
+      <a href="./terms.html">Kullanım Koşulları</a>
+      <a href="./support.html">Destek</a>
+    </div>
+  </footer>
+  
+</body>
+</html>
